@@ -2,6 +2,11 @@
 import './App.css'
 import { useEffect } from 'react'
 
+import hospitalImage from '../images/hospital.png'
+import museoImage from '../images/museo.png'
+import studyBuddyImage from '../images/study-buddy.png'
+import taskImage from '../images/task.png'
+
 function App() {
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -29,8 +34,8 @@ function App() {
             <h1>Salauddin Titumir Uday</h1>
             <p className="tagline">Computer Science & Engineering Student</p>
             <p className="intro">
-              Building web applications, machine learning research models,
-              and developer tools. Interested in clean architecture,
+              Building web applications, developer tools, and exploring
+              software engineering. Interested in clean architecture,
               practical problem-solving, and exploring how things work.
             </p>
 
@@ -55,17 +60,23 @@ function App() {
                 </div>
 
                 <div className="card-media">
-                  <span className="card-glyph" aria-hidden="true">H</span>
+                  <img
+                    src={hospitalImage}
+                    alt="Hospital Management System screenshot"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  />
                 </div>
 
                 <p className="card-outcome">
                   A role-based hospital management system with patient records,
-                  appointment booking, prescriptions, and conflict detection.
+                  doctor schedules, appointment booking, prescriptions,
+                  lab reports, and billing.
                 </p>
 
                 <div className="card-pills">
                   <span className="pill">React</span>
                   <span className="pill">ASP.NET Core</span>
+                  <span className="pill">Entity Framework</span>
                   <span className="pill">SQLite</span>
                 </div>
 
@@ -83,99 +94,141 @@ function App() {
 
               <article className="card">
                 <div className="card-header">
-                  <h3 className="card-title">Medicore</h3>
-                  <span className="card-tag">PWA / ML</span>
+                  <h3 className="card-title">Museo</h3>
+                  <span className="card-tag">Full-stack</span>
                 </div>
 
                 <div className="card-media">
-                  <span className="card-glyph" aria-hidden="true">M</span>
+                  <img
+                    src={museoImage}
+                    alt="Museo screenshot"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  />
                 </div>
 
                 <p className="card-outcome">
-                  A pharmacy management PWA for inventory and sales,
-                  with demand prediction based on sales history.
+                  An art-ranking platform where users vote between pairs
+                  of artworks. Uses Elo ratings to rank artwork and
+                  match users with similarly rated pieces.
                 </p>
 
                 <div className="card-pills">
-                  <span className="pill">Angular</span>
-                  <span className="pill">TypeScript</span>
-                  <span className="pill">Machine Learning</span>
+                  <span className="pill">React</span>
+                  <span className="pill">Node.js</span>
+                  <span className="pill">Express</span>
+                  <span className="pill">Supabase</span>
                 </div>
 
                 <div className="card-links">
                   <a
                     className="card-link"
-                    href="https://github.com/tetumer/Medicore"
+                    href="https://github.com/tetumer/Museo"
                     target="_blank"
                     rel="noreferrer"
                   >
                     GitHub ↗
+                  </a>
+                  <a
+                    className="card-link"
+                    href="https://museo-sage-pi.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
                   </a>
                 </div>
               </article>
 
               <article className="card">
                 <div className="card-header">
-                  <h3 className="card-title">MammXAI</h3>
-                  <span className="card-tag">Research</span>
+                  <h3 className="card-title">Study-buddy</h3>
+                  <span className="card-tag">PWA</span>
                 </div>
 
                 <div className="card-media">
-                  <span className="card-glyph" aria-hidden="true">X</span>
+                  <img
+                    src={studyBuddyImage}
+                    alt="Study-buddy screenshot"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  />
                 </div>
 
                 <p className="card-outcome">
-                  Research project exploring leakage-aware breast cancer
-                  detection using machine learning.
+                  An installable study dashboard with a study timer,
+                  subject tracking, daily statistics, goals, weekly
+                  routines, reminders, and notes.
                 </p>
 
                 <div className="card-pills">
-                  <span className="pill">Python</span>
-                  <span className="pill">Machine Learning</span>
-                  <span className="pill">Research</span>
+                  <span className="pill">HTML</span>
+                  <span className="pill">CSS</span>
+                  <span className="pill">JavaScript</span>
+                  <span className="pill">PWA</span>
                 </div>
 
                 <div className="card-links">
                   <a
                     className="card-link"
-                    href="https://github.com/tetumer/MammXAI"
+                    href="https://github.com/tetumer/Study-buddy"
                     target="_blank"
                     rel="noreferrer"
                   >
                     GitHub ↗
+                  </a>
+                  <a
+                    className="card-link"
+                    href="https://tetumer.github.io/study-buddy/startup.html"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
                   </a>
                 </div>
               </article>
 
               <article className="card">
                 <div className="card-header">
-                  <h3 className="card-title">Tools</h3>
-                  <span className="card-tag">Developer Tools</span>
+                  <h3 className="card-title">Task- (Moi)</h3>
+                  <span className="card-tag">Full-stack</span>
                 </div>
 
                 <div className="card-media">
-                  <span className="card-glyph" aria-hidden="true">T</span>
+                  <img
+                    src={taskImage}
+                    alt="Task- screenshot"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  />
                 </div>
 
                 <p className="card-outcome">
-                  A collection of small utilities and experiments
-                  built to solve practical problems.
+                  A gamified task manager with personality quizzes,
+                  tasks, XP, points, a wallet, shop, and penalties
+                  for unplanned free time.
                 </p>
 
                 <div className="card-pills">
-                  <span className="pill">Python</span>
-                  <span className="pill">C++</span>
-                  <span className="pill">Automation</span>
+                  <span className="pill">Node.js</span>
+                  <span className="pill">Express</span>
+                  <span className="pill">Turso</span>
+                  <span className="pill">JavaScript</span>
                 </div>
 
                 <div className="card-links">
                   <a
                     className="card-link"
-                    href="https://github.com/tetumer/Tools"
+                    href="https://github.com/tetumer/task-"
                     target="_blank"
                     rel="noreferrer"
                   >
                     GitHub ↗
+                  </a>
+                  <a
+                    className="card-link"
+                    href="https://task-8dce.onrender.com"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
                   </a>
                 </div>
               </article>
@@ -192,6 +245,32 @@ function App() {
 
               <article className="card">
                 <div className="card-header">
+                  <h3 className="card-title">Medicore</h3>
+                  <span className="card-tag">PWA / ML</span>
+                </div>
+                <p className="card-outcome">
+                  A pharmacy management PWA for inventory and sales,
+                  with demand prediction based on sales history.
+                </p>
+                <div className="card-pills">
+                  <span className="pill">Angular</span>
+                  <span className="pill">TypeScript</span>
+                  <span className="pill">Machine Learning</span>
+                </div>
+                <div className="card-links">
+                  <a
+                    className="card-link"
+                    href="https://github.com/tetumer/Medicore"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </article>
+
+              <article className="card">
+                <div className="card-header">
                   <h3 className="card-title">Story-reader</h3>
                   <span className="card-tag">C++</span>
                 </div>
@@ -202,46 +281,6 @@ function App() {
                   <a
                     className="card-link"
                     href="https://github.com/tetumer/Story-reader"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub ↗
-                  </a>
-                </div>
-              </article>
-
-              <article className="card">
-                <div className="card-header">
-                  <h3 className="card-title">Study-buddy</h3>
-                  <span className="card-tag">Web App</span>
-                </div>
-                <p className="card-outcome">
-                  A project focused on study and productivity.
-                </p>
-                <div className="card-links">
-                  <a
-                    className="card-link"
-                    href="https://github.com/tetumer/Study-buddy"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub ↗
-                  </a>
-                </div>
-              </article>
-
-              <article className="card">
-                <div className="card-header">
-                  <h3 className="card-title">Task-</h3>
-                  <span className="card-tag">Web App</span>
-                </div>
-                <p className="card-outcome">
-                  A task management application with quizzes, rewards, and user profiles.
-                </p>
-                <div className="card-links">
-                  <a
-                    className="card-link"
-                    href="https://github.com/tetumer/task-"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -276,7 +315,8 @@ function App() {
                   <span className="card-tag">Telegram Bot</span>
                 </div>
                 <p className="card-outcome">
-                  A personal Telegram bot built to provide useful tools and automated interactions.
+                  A personal Telegram bot built to provide useful tools
+                  and automated interactions.
                 </p>
                 <div className="card-pills">
                   <span className="pill">Python</span>
@@ -308,11 +348,6 @@ function App() {
             </div>
           </div>
         </section>
-
-
-
-
-
 
         <section className="skills reveal">
           <div className="container">
